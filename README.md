@@ -2,6 +2,8 @@
 
 CardVision AI is an independent computer vision research prototype that helps a professional trading-card grader inspect a card. It finds the card in a photograph, corrects perspective, measures centring, flags candidate corner, edge and surface defects, reads printed metadata, and retrieves visually similar reference cards. Every output comes with its evidence and limitations. The grader accepts, rejects or corrects each finding, and assigns the grade.
 
+**Live demo:** https://cardvision-ai-demo.streamlit.app (Streamlit Community Cloud, CPU, low-memory mode: one model at a time; first model load takes about a minute).
+
 It is **not** a production or commercially validated grading system. It does not assign grades, and it does not authenticate cards. It is a personal portfolio project: it is not affiliated with, endorsed by or built with data from any grading company or university.
 
 ![Pipeline on a synthetic multi-defect sample](docs/img/pipeline.png)
