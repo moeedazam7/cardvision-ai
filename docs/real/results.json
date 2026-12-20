@@ -1,0 +1,1069 @@
+[
+  {
+    "file": "real_01.jpg",
+    "title": "File:\"Енот\" первая бейсбольная карточка России..jpg",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1280,
+      960
+    ],
+    "detection_conf": 0.452,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.6637,
+      "area_frac": 0.1599,
+      "solidity": 0.9783,
+      "confidence": 0.7529,
+      "outside_bg_frac": 0.789,
+      "corner_rounding": 0.0657,
+      "separate_candidates": 1
+    },
+    "notes": [
+      "1 other separate card-like object(s) found: confirm this is the card you mean, or photograph one card at a time.",
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        70.9,
+        29.1
+      ],
+      "tb": [
+        49.9,
+        50.1
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 5,
+      "surface_scratch": 3
+    },
+    "defect_limitations": [
+      "Border is white/very light on left, right, top: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": [
+        "New series of baseball",
+        0.7286662915048284
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "New series of baseball",
+        "cards:",
+        "Baseball lab:",
+        "100 pieces:"
+      ]
+    },
+    "seconds": 8.66
+  },
+  {
+    "file": "real_02.jpg",
+    "title": "File:1955-Topps-Baseball-Sandy-Koufax.jpg",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      400,
+      278
+    ],
+    "detection_conf": 0.29,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.6975,
+      "area_frac": 0.7444,
+      "solidity": 0.8016,
+      "confidence": 0.2897,
+      "outside_bg_frac": 0.436,
+      "corner_rounding": 0.0073,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        47.1,
+        52.9
+      ],
+      "tb": [
+        86.7,
+        13.3
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 2,
+      "edge_whitening": 2,
+      "surface_scratch": 1
+    },
+    "defect_limitations": [
+      "Border is white/very light on top: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": [
+        "S",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "seconds": 4.71
+  },
+  {
+    "file": "real_03.jpg",
+    "title": "File:1980sDonruss.jpg",
+    "license": "CC0",
+    "size": [
+      1280,
+      2274
+    ],
+    "detection_conf": 0.391,
+    "method": "background",
+    "scores": {
+      "aspect": 0.8275,
+      "area_frac": 0.2328,
+      "solidity": 1.0011,
+      "confidence": 0.6516,
+      "outside_bg_frac": 0.799,
+      "corner_rounding": 0.0233,
+      "separate_candidates": 1
+    },
+    "notes": [
+      "1 other separate card-like object(s) found: confirm this is the card you mean, or photograph one card at a time.",
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        28.0,
+        72.0
+      ],
+      "tb": [
+        86.0,
+        14.0
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 1,
+      "edge_whitening": 3,
+      "surface_scratch": 5
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": [
+        "DubS",
+        0.18382827937602997
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "DubS",
+        "&",
+        "B01rus3",
+        "@01ruSS",
+        "Jomru5s",
+        "J0mrus3",
+        "2aceballli",
+        "Baseball",
+        "CARDS",
+        "PUZZLE:",
+        "'Rageballl",
+        "Thall"
+      ]
+    },
+    "seconds": 6.17
+  },
+  {
+    "file": "real_04.jpg",
+    "title": "File:Al Leslie.jpg",
+    "license": "Public domain",
+    "size": [
+      740,
+      1032
+    ],
+    "detection_conf": 0.417,
+    "method": "background",
+    "scores": {
+      "aspect": 0.6839,
+      "area_frac": 0.8884,
+      "solidity": 0.9973,
+      "confidence": 0.4172,
+      "outside_bg_frac": 0.992,
+      "corner_rounding": 0.005,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The outline has sharp corners. Die-cut cards normally have rounded corners, so this may be a printed inner frame (or a square-cut vintage card)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        54.9,
+        45.1
+      ],
+      "tb": [
+        63.4,
+        36.6
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 2,
+      "edge_whitening": 1,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": [
+        "ZENITHS",
+        0.9986949679488285
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "rocheSTer",
+        "ZENITHS",
+        "Cba",
+        "AL LESLIE"
+      ]
+    },
+    "seconds": 4.64
+  },
+  {
+    "file": "real_05.jpg",
+    "title": "File:Bertha Heyman 1888 tobacco card.jpg",
+    "license": "Public domain",
+    "size": [
+      1121,
+      1449
+    ],
+    "detection_conf": 0.211,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.6546,
+      "area_frac": 0.3456,
+      "solidity": 0.2963,
+      "confidence": 0.2111,
+      "outside_bg_frac": 0.518,
+      "corner_rounding": 0.2085,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        58.8,
+        41.2
+      ],
+      "tb": [
+        47.2,
+        52.8
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 3,
+      "edge_whitening": 6,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": []
+    },
+    "seconds": 3.81
+  },
+  {
+    "file": "real_06.jpg",
+    "title": "File:Bill russell fleer card 1961.jpg",
+    "license": "Public domain",
+    "size": [
+      747,
+      1049
+    ],
+    "detection_conf": 0.181,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.7534,
+      "area_frac": 0.0545,
+      "solidity": 0.8229,
+      "confidence": 0.181,
+      "outside_bg_frac": 0.386,
+      "corner_rounding": 0.0581,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        51.8,
+        48.2
+      ],
+      "tb": [
+        64.0,
+        36.0
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 6,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": [
+        "3"
+      ]
+    },
+    "seconds": 4.29
+  },
+  {
+    "file": "real_08.jpg",
+    "title": "File:Cigaretten Bilderdienst sleeves.jpg",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1280,
+      964
+    ],
+    "detection_conf": 0.255,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.8288,
+      "area_frac": 0.7964,
+      "solidity": 0.1767,
+      "confidence": 0.2547,
+      "outside_bg_frac": 0.717,
+      "corner_rounding": 0.1473,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        29.3,
+        70.7
+      ],
+      "tb": [
+        83.6,
+        16.4
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 1,
+      "edge_whitening": 4,
+      "surface_scratch": 13
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": [
+        "3ndd=",
+        0.002725458941402367
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "5",
+        "9",
+        "h",
+        "1",
+        "1",
+        "3",
+        "64",
+        "J",
+        "1",
+        "6",
+        "8",
+        "9"
+      ]
+    },
+    "seconds": 8.96
+  },
+  {
+    "file": "real_09.jpg",
+    "title": "File:Cigarettenplaatje Cigarettes Compagnie Russe J. Sadzawka, portret van Cleo de Merode in wandelkostuum, RP-F-F15862-G.jpg",
+    "license": "CC0",
+    "size": [
+      1280,
+      1479
+    ],
+    "detection_conf": 0.58,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.8218,
+      "area_frac": 0.7478,
+      "solidity": 0.9821,
+      "confidence": 0.5797,
+      "outside_bg_frac": 1.0,
+      "corner_rounding": 0.0068,
+      "separate_candidates": 0
+    },
+    "notes": [],
+    "flagged": false,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        44.9,
+        55.1
+      ],
+      "tb": [
+        25.4,
+        74.6
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 1,
+      "surface_scratch": 5
+    },
+    "defect_limitations": [
+      "Border is white/very light on left, right, bottom: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": [
+        "Fumez les (igarettes (oMPagIe , d BSADZAWKA: Russe",
+        0.706253284208591
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "Cleo de_Merode",
+        "les",
+        "e la",
+        "d BSADZAWKA:",
+        "(igarettes",
+        "Russe",
+        "(oMPagIe ,",
+        "Fumez"
+      ]
+    },
+    "seconds": 6.07
+  },
+  {
+    "file": "real_10.jpg",
+    "title": "File:Cigarettenplaatje Cigarettes Compagnie Russe J. Sadzawka, portret van Cleo de Merode, RP-F-F15862-F.jpg",
+    "license": "CC0",
+    "size": [
+      1280,
+      1528
+    ],
+    "detection_conf": 0.586,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.8154,
+      "area_frac": 0.7454,
+      "solidity": 0.9801,
+      "confidence": 0.5857,
+      "outside_bg_frac": 0.998,
+      "corner_rounding": 0.0236,
+      "separate_candidates": 0
+    },
+    "notes": [],
+    "flagged": false,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        47.6,
+        52.4
+      ],
+      "tb": [
+        46.6,
+        53.4
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 1,
+      "surface_scratch": 1
+    },
+    "defect_limitations": [
+      "Border is white/very light on left, right, top: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": [
+        "Fumez les (igarettes (OMPAgnIe ,7 d BADZAWKA, Russe",
+        0.6759040635974851
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "Cleo de Merode ",
+        "les",
+        "de la",
+        "d BADZAWKA,",
+        "(igarettes",
+        "Russe",
+        "(OMPAgnIe ,7",
+        "Fumez"
+      ]
+    },
+    "seconds": 4.36
+  },
+  {
+    "file": "real_11.jpg",
+    "title": "File:Feyenoord-Go-Ahead-Cigarette-Card.jpg",
+    "license": "Public domain",
+    "size": [
+      1200,
+      856
+    ],
+    "detection_conf": 0.12,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.594,
+      "area_frac": 0.4816,
+      "solidity": 0.4102,
+      "confidence": 0.1196,
+      "outside_bg_frac": 0.524,
+      "corner_rounding": 0.0196,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        45.0,
+        55.0
+      ],
+      "tb": [
+        50.1,
+        49.9
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 2,
+      "edge_whitening": 5,
+      "surface_scratch": 8
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": []
+    },
+    "seconds": 3.45
+  },
+  {
+    "file": "real_12.jpg",
+    "title": "File:Fox mc638.24 (9494431811).jpg",
+    "license": "No restrictions",
+    "size": [
+      1280,
+      1750
+    ],
+    "detection_conf": 0.18,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.5294,
+      "area_frac": 0.5998,
+      "solidity": 0.9999,
+      "confidence": 0.1803,
+      "outside_bg_frac": 1.0,
+      "corner_rounding": 0.0191,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        14.9,
+        85.1
+      ],
+      "tb": [
+        59.3,
+        40.7
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 0,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [
+      "Border is white/very light on left, right, top, bottom: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": [
+        "U: S: BLOOMER GIRLS",
+        0.8165561348160644
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "Mabel",
+        "Bohle",
+        "U: S: BLOOMER",
+        "GIRLS"
+      ]
+    },
+    "seconds": 4.13
+  },
+  {
+    "file": "real_13.jpg",
+    "title": "File:John Malangone Graded baseball card, New York Yankees minor league affiliate team, Three Rivers Quebec Canada.jpg",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      900,
+      1600
+    ],
+    "detection_conf": 0.96,
+    "method": "background",
+    "scores": {
+      "aspect": 0.6908,
+      "area_frac": 0.2348,
+      "solidity": 0.9995,
+      "confidence": 0.9599,
+      "outside_bg_frac": 1.0,
+      "corner_rounding": 0.0077,
+      "separate_candidates": 0
+    },
+    "notes": [],
+    "flagged": false,
+    "centring": {
+      "reliable": true,
+      "lr": [
+        55.1,
+        44.9
+      ],
+      "tb": [
+        33.3,
+        66.7
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 0,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": [
+        "JoKn MALANGONE Yankees de  Rivieres",
+        0.5938837197288213
+      ],
+      "number": null,
+      "year": [
+        "1952",
+        0.9649390578269958
+      ],
+      "tokens": [
+        "JoKn MALANGONE",
+        "Yankees",
+        "de  Rivieres",
+        "Receveur",
+        "Ne; Newi-York; NAY-",
+        "17 Aout, 1932",
+        "No;",
+        "96 de Ia",
+        "sorie \"Provinciale\"",
+        "1952"
+      ]
+    },
+    "seconds": 7.16
+  },
+  {
+    "file": "real_14.jpg",
+    "title": "File:Lance Alworth wr.jpg",
+    "license": "Public domain",
+    "size": [
+      822,
+      1344
+    ],
+    "detection_conf": 0.104,
+    "method": "background",
+    "scores": {
+      "aspect": 0.7679,
+      "area_frac": 0.2616,
+      "solidity": 1.0885,
+      "confidence": 0.104,
+      "outside_bg_frac": 0.004,
+      "corner_rounding": 0.0,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The outline has sharp corners. Die-cut cards normally have rounded corners, so this may be a printed inner frame (or a square-cut vintage card).",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        78.6,
+        21.4
+      ],
+      "tb": [
+        86.2,
+        13.8
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 2,
+      "surface_scratch": 0
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": []
+    },
+    "seconds": 3.06
+  },
+  {
+    "file": "real_15.jpg",
+    "title": "File:MagicTheGatheringCards.jpg",
+    "license": "CC BY 4.0",
+    "size": [
+      512,
+      341
+    ],
+    "detection_conf": 0.06,
+    "method": "background",
+    "scores": {
+      "aspect": 0.4587,
+      "area_frac": 0.6971,
+      "solidity": 0.5325,
+      "confidence": 0.06,
+      "outside_bg_frac": 0.878,
+      "corner_rounding": 0.2495,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        38.2,
+        61.8
+      ],
+      "tb": [
+        28.6,
+        71.4
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 1,
+      "edge_whitening": 6,
+      "surface_scratch": 9
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": []
+    },
+    "seconds": 2.89
+  },
+  {
+    "file": "real_16.jpg",
+    "title": "File:Shohei Ohtani 2018 Topps Future Stars FS-5 Black parallel misidentification comparison.png",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1280,
+      592
+    ],
+    "detection_conf": 0.328,
+    "method": "background",
+    "scores": {
+      "aspect": 0.7402,
+      "area_frac": 0.048,
+      "solidity": 0.9722,
+      "confidence": 0.3277,
+      "outside_bg_frac": 0.263,
+      "corner_rounding": 0.0223,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually.",
+      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        35.3,
+        64.7
+      ],
+      "tb": [
+        60.8,
+        39.2
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 3,
+      "surface_scratch": 8
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": [
+        "3",
+        "3"
+      ]
+    },
+    "seconds": 3.12
+  },
+  {
+    "file": "real_17.jpg",
+    "title": "File:Uncle Sam Picture Cards, Gum Inc. (22733420577).jpg",
+    "license": "CC BY 2.0",
+    "size": [
+      1280,
+      1039
+    ],
+    "detection_conf": 0.383,
+    "method": "background",
+    "scores": {
+      "aspect": 0.6039,
+      "area_frac": 0.1575,
+      "solidity": 0.9965,
+      "confidence": 0.6389,
+      "outside_bg_frac": 0.923,
+      "corner_rounding": 0.0109,
+      "separate_candidates": 2
+    },
+    "notes": [
+      "2 other separate card-like object(s) found: confirm this is the card you mean, or photograph one card at a time.",
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": true,
+      "lr": [
+        46.4,
+        53.6
+      ],
+      "tb": [
+        50.9,
+        49.1
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 3,
+      "surface_scratch": 4
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": [
+        "Gue",
+        0.24115757054954398
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "JA",
+        "Gue"
+      ]
+    },
+    "seconds": 3.16
+  },
+  {
+    "file": "real_18.jpg",
+    "title": "File:Kobie Turner Rookie Card 2023 Panini Select -54 Red and Blue Prizms Die Cuts.jpg",
+    "license": "CC BY 4.0",
+    "size": [
+      727,
+      1024
+    ],
+    "detection_conf": 0.497,
+    "method": "background",
+    "scores": {
+      "aspect": 0.733,
+      "area_frac": 0.0991,
+      "solidity": 0.6994,
+      "confidence": 0.4973,
+      "outside_bg_frac": 0.913,
+      "corner_rounding": 0.0312,
+      "separate_candidates": 0
+    },
+    "notes": [
+      "Low detection confidence: verify the outline and correct corners manually."
+    ],
+    "flagged": true,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        47.5,
+        52.5
+      ],
+      "tb": [
+        17.5,
+        82.5
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 4,
+      "edge_whitening": 7,
+      "surface_scratch": 47
+    },
+    "defect_limitations": [],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": []
+    },
+    "seconds": 3.46
+  },
+  {
+    "file": "real_19.jpg",
+    "title": "File:Nolan Gorman Rookie Card (Back).jpg",
+    "license": "CC0",
+    "size": [
+      1280,
+      966
+    ],
+    "detection_conf": 0.69,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.7924,
+      "area_frac": 0.8105,
+      "solidity": 0.986,
+      "confidence": 0.6904,
+      "outside_bg_frac": 1.0,
+      "corner_rounding": 0.0231,
+      "separate_candidates": 0
+    },
+    "notes": [],
+    "flagged": false,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        37.0,
+        63.0
+      ],
+      "tb": [
+        36.6,
+        63.4
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 3,
+      "surface_scratch": 4
+    },
+    "defect_limitations": [
+      "Border is white/very light on top, bottom: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": null,
+      "number": null,
+      "year": null,
+      "tokens": [
+        "5",
+        "10892",
+        "1",
+        "8",
+        "B",
+        "Jl",
+        "g",
+        "1",
+        "9",
+        "1",
+        "3",
+        "{"
+      ]
+    },
+    "seconds": 16.45
+  },
+  {
+    "file": "real_20.jpg",
+    "title": "File:Mark Schmidt Topps Rookie Football Card.jpg",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      740,
+      1042
+    ],
+    "detection_conf": 0.898,
+    "method": "edges",
+    "scores": {
+      "aspect": 0.6757,
+      "area_frac": 0.8066,
+      "solidity": 0.9974,
+      "confidence": 0.8978,
+      "outside_bg_frac": 1.0,
+      "corner_rounding": 0.0217,
+      "separate_candidates": 0
+    },
+    "notes": [],
+    "flagged": false,
+    "centring": {
+      "reliable": false,
+      "lr": [
+        52.4,
+        47.6
+      ],
+      "tb": [
+        36.5,
+        63.5
+      ]
+    },
+    "defect_candidates": {
+      "corner_wear": 0,
+      "edge_whitening": 0,
+      "surface_scratch": 4
+    },
+    "defect_limitations": [
+      "Border is white/very light on left, right, top: edge and corner whitening cannot be separated from the printed border there."
+    ],
+    "ocr": {
+      "name": [
+        "SCHMIDT",
+        0.9350215780158706
+      ],
+      "number": null,
+      "year": null,
+      "tokens": [
+        "~r2s",
+        "@Begichi",
+        "MARK",
+        "WR",
+        "SCHMIDT",
+        "ROoKE",
+        "SU2ER",
+        "[Opp5]"
+      ]
+    },
+    "seconds": 7.93
+  }
+]

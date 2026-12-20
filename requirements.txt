@@ -1,0 +1,14 @@
+# Tested versions (Python 3.11, CPU). Lower bounds keep installs flexible.
+# CPU-only PyTorch wheels: on Linux (e.g. Streamlit Community Cloud) the default PyPI torch wheel
+# bundles CUDA libraries of several GB, which this CPU app never uses.
+--extra-index-url https://download.pytorch.org/whl/cpu
+opencv-python-headless>=4.9
+numpy>=1.26,<2.3
+Pillow>=10.0
+streamlit>=1.40
+easyocr>=1.7
+torch>=2.2
+torchvision>=0.17
+open_clip_torch>=2.24
+fpdf2>=2.7
+pytest>=8.0

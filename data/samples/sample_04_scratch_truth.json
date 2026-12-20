@@ -1,0 +1,49 @@
+{
+  "borders": {
+    "left": 48,
+    "right": 25,
+    "top": 47,
+    "bottom": 42
+  },
+  "name": "Ember Drake",
+  "number": "011/200",
+  "defects": [
+    {
+      "kind": "surface_scratch",
+      "bbox": [
+        421,
+        455,
+        149,
+        37
+      ],
+      "location": "surface"
+    }
+  ],
+  "palette_index": 0,
+  "corners": [
+    [
+      144.8000030517578,
+      282.3500061035156
+    ],
+    [
+      854.7100219726562,
+      122.86000061035156
+    ],
+    [
+      1087.780029296875,
+      1101.1600341796875
+    ],
+    [
+      381.7900085449219,
+      1270.010009765625
+    ]
+  ],
+  "photo": {
+    "rotation_deg": -13.337475372120577,
+    "perspective": 0.0057585074182136585,
+    "lighting": 0.3,
+    "noise": 3.9044808483325797,
+    "background": "cloth"
+  },
+  "reference": "011_Ember_Drake"
+}

@@ -1,0 +1,69 @@
+{
+  "borders": {
+    "left": 44,
+    "right": 38,
+    "top": 39,
+    "bottom": 44
+  },
+  "name": "Frost Wisp",
+  "number": "015/200",
+  "defects": [
+    {
+      "kind": "corner_wear",
+      "bbox": [
+        597,
+        1,
+        29,
+        28
+      ],
+      "location": "top_right"
+    },
+    {
+      "kind": "edge_whitening",
+      "bbox": [
+        284,
+        0,
+        114,
+        7
+      ],
+      "location": "top"
+    },
+    {
+      "kind": "surface_scratch",
+      "bbox": [
+        352,
+        401,
+        61,
+        95
+      ],
+      "location": "surface"
+    }
+  ],
+  "palette_index": 4,
+  "corners": [
+    [
+      416.9700012207031,
+      141.8000030517578
+    ],
+    [
+      1146.77001953125,
+      347.70001220703125
+    ],
+    [
+      871.7999877929688,
+      1403.97998046875
+    ],
+    [
+      91.20999908447266,
+      1131.1199951171875
+    ]
+  ],
+  "photo": {
+    "rotation_deg": 18.0,
+    "perspective": 0.05,
+    "lighting": 0.2465876175132839,
+    "noise": 3.346110987548668,
+    "background": "wood"
+  },
+  "reference": "015_Frost_Wisp"
+}

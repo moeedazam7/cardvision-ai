@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "date": "2026-12-20",
+    "platform": "Darwin arm64, Python 3.11.15",
+    "runtime_s": 307.5
+  },
+  "geometry": {
+    "n": 200,
+    "detection": {
+      "success_rate": 0.84,
+      "success_rate_contrast_ge_25": 0.9032258064516129,
+      "n_contrast_ge_25": 186,
+      "success_rate_contrast_lt_25": 0.0,
+      "n_contrast_lt_25": 14,
+      "corner_err_px_median": 1.108520746231079,
+      "corner_err_px_p95": 2.8891037940979007,
+      "corner_err_px_max": 3.6135735511779785,
+      "failures": 32,
+      "failures_flagged_low_confidence": 31,
+      "successes_flagged_low_confidence": 0,
+      "median_ms": 103.34875015541911,
+      "failure_examples": [
+        {
+          "seed": 10001,
+          "corner_err": 67.24,
+          "conf": 0.44,
+          "contrast": 1.0,
+          "background": "dark"
+        },
+        {
+          "seed": 10006,
+          "corner_err": 61.51,
+          "conf": 0.22,
+          "contrast": 33.87,
+          "background": "cloth"
+        },
+        {
+          "seed": 10008,
+          "corner_err": 62.15,
+          "conf": 0.43,
+          "contrast": 4.0,
+          "background": "dark"
+        },
+        {
+          "seed": 10024,
+          "corner_err": 712.86,
+          "conf": 0.28,
+          "contrast": 52.88,
+          "background": "cloth"
+        },
+        {
+          "seed": 10025,
+          "corner_err": 74.67,
+          "conf": 0.23,
+          "contrast": 11.0,
+          "background": "dark"
+        },
+        {
+          "seed": 10028,
+          "corner_err": 71.88,
+          "conf": 0.21,
+          "contrast": 35.74,
+          "background": "cloth"
+        },
+        {
+          "seed": 10038,
+          "corner_err": 68.96,
+          "conf": 0.2,
+          "contrast": 52.92,
+          "background": "cloth"
+        },
+        {
+          "seed": 10039,
+          "corner_err": 59.35,
+          "conf": 0.22,
+          "contrast": 34.99,
+          "background": "cloth"
+        }
+      ]
+    },
+    "centring": {
+      "n_measured": 168,
+      "reliable_rate": 1.0,
+      "width_mae_px": 0.7609477259964673,
+      "width_mae_mm": 0.07609477259964674,
+      "width_bias_px": -0.2804402765194438,
+      "width_p95_abs_px": 1.913881441950798,
+      "width_max_abs_px": 4.082057148218155,
+      "lr_ratio_mae_pts": 0.8372521616545221,
+      "tb_ratio_mae_pts": 0.7871715183974677,
+      "lr_ratio_p95_pts": 1.3637377814941152
+    }
+  },
+  "full_art": {
+    "n": 50,
+    "flagged_unreliable_rate": 1.0
+  },
+  "defects": {
+    "corner_wear": {
+      "cards": 51,
+      "recall": 1.0,
+      "false_candidates": 0,
+      "false_candidates_per_card": 0.0,
+      "skipped_detection_failure": 9
+    },
+    "edge_whitening": {
+      "cards": 50,
+      "recall": 1.0,
+      "false_candidates": 0,
+      "false_candidates_per_card": 0.0,
+      "skipped_detection_failure": 10
+    },
+    "surface_scratch": {
+      "cards": 48,
+      "recall": 0.4583333333333333,
+      "false_candidates": 2,
+      "false_candidates_per_card": 0.041666666666666664,
+      "skipped_detection_failure": 12
+    },
+    "clean_cards": {
+      "cards": 49,
+      "false_candidates": 2,
+      "per_card": 0.04081632653061224
+    }
+  },
+  "ocr": {
+    "cards": 34,
+    "name_exact_rate": 1.0,
+    "number_exact_rate": 1.0,
+    "median_ms_incl_180_retry": 2859.638166381046
+  },
+  "similarity": {
+    "queries": 44,
+    "gallery": 24,
+    "top1": 0.9318181818181818,
+    "top3": 0.9772727272727273,
+    "median_top1_top2_margin": 0.015383541584014893
+  }
+}
