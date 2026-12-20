@@ -56,7 +56,7 @@
         "100 pieces:"
       ]
     },
-    "seconds": 8.66
+    "seconds": 12.4
   },
   {
     "file": "real_02.jpg",
@@ -114,7 +114,7 @@
         "1"
       ]
     },
-    "seconds": 4.71
+    "seconds": 9.91
   },
   {
     "file": "real_03.jpg",
@@ -179,7 +179,7 @@
         "Thall"
       ]
     },
-    "seconds": 6.17
+    "seconds": 16.56
   },
   {
     "file": "real_04.jpg",
@@ -236,7 +236,7 @@
         "AL LESLIE"
       ]
     },
-    "seconds": 4.64
+    "seconds": 8.31
   },
   {
     "file": "real_05.jpg",
@@ -285,7 +285,7 @@
       "year": null,
       "tokens": []
     },
-    "seconds": 3.81
+    "seconds": 5.85
   },
   {
     "file": "real_06.jpg",
@@ -336,7 +336,7 @@
         "3"
       ]
     },
-    "seconds": 4.29
+    "seconds": 6.06
   },
   {
     "file": "real_08.jpg",
@@ -400,7 +400,7 @@
         "9"
       ]
     },
-    "seconds": 8.96
+    "seconds": 22.16
   },
   {
     "file": "real_09.jpg",
@@ -460,7 +460,7 @@
         "Fumez"
       ]
     },
-    "seconds": 6.07
+    "seconds": 20.78
   },
   {
     "file": "real_10.jpg",
@@ -520,56 +520,7 @@
         "Fumez"
       ]
     },
-    "seconds": 4.36
-  },
-  {
-    "file": "real_11.jpg",
-    "title": "File:Feyenoord-Go-Ahead-Cigarette-Card.jpg",
-    "license": "Public domain",
-    "size": [
-      1200,
-      856
-    ],
-    "detection_conf": 0.12,
-    "method": "edges",
-    "scores": {
-      "aspect": 0.594,
-      "area_frac": 0.4816,
-      "solidity": 0.4102,
-      "confidence": 0.1196,
-      "outside_bg_frac": 0.524,
-      "corner_rounding": 0.0196,
-      "separate_candidates": 0
-    },
-    "notes": [
-      "Low detection confidence: verify the outline and correct corners manually.",
-      "The area just outside the outline does not look like background: the outline may be an inner printed frame (card border similar to the background?)."
-    ],
-    "flagged": true,
-    "centring": {
-      "reliable": false,
-      "lr": [
-        45.0,
-        55.0
-      ],
-      "tb": [
-        50.1,
-        49.9
-      ]
-    },
-    "defect_candidates": {
-      "corner_wear": 2,
-      "edge_whitening": 5,
-      "surface_scratch": 8
-    },
-    "defect_limitations": [],
-    "ocr": {
-      "name": null,
-      "number": null,
-      "year": null,
-      "tokens": []
-    },
-    "seconds": 3.45
+    "seconds": 10.55
   },
   {
     "file": "real_12.jpg",
@@ -627,7 +578,7 @@
         "GIRLS"
       ]
     },
-    "seconds": 4.13
+    "seconds": 11.91
   },
   {
     "file": "real_13.jpg",
@@ -690,7 +641,7 @@
         "1952"
       ]
     },
-    "seconds": 7.16
+    "seconds": 17.06
   },
   {
     "file": "real_14.jpg",
@@ -740,7 +691,7 @@
       "year": null,
       "tokens": []
     },
-    "seconds": 3.06
+    "seconds": 9.03
   },
   {
     "file": "real_15.jpg",
@@ -788,7 +739,7 @@
       "year": null,
       "tokens": []
     },
-    "seconds": 2.89
+    "seconds": 14.55
   },
   {
     "file": "real_16.jpg",
@@ -798,15 +749,15 @@
       1280,
       592
     ],
-    "detection_conf": 0.328,
+    "detection_conf": 0.373,
     "method": "background",
     "scores": {
-      "aspect": 0.7402,
-      "area_frac": 0.048,
-      "solidity": 0.9722,
-      "confidence": 0.3277,
-      "outside_bg_frac": 0.263,
-      "corner_rounding": 0.0223,
+      "aspect": 0.7029,
+      "area_frac": 0.0453,
+      "solidity": 1.0138,
+      "confidence": 0.373,
+      "outside_bg_frac": 0.366,
+      "corner_rounding": 0.0377,
       "separate_candidates": 0
     },
     "notes": [
@@ -817,18 +768,18 @@
     "centring": {
       "reliable": false,
       "lr": [
-        35.3,
-        64.7
+        35.2,
+        64.8
       ],
       "tb": [
-        60.8,
-        39.2
+        66.4,
+        33.6
       ]
     },
     "defect_candidates": {
       "corner_wear": 0,
-      "edge_whitening": 3,
-      "surface_scratch": 8
+      "edge_whitening": 4,
+      "surface_scratch": 6
     },
     "defect_limitations": [],
     "ocr": {
@@ -836,11 +787,11 @@
       "number": null,
       "year": null,
       "tokens": [
-        "3",
+        "2",
         "3"
       ]
     },
-    "seconds": 3.12
+    "seconds": 9.83
   },
   {
     "file": "real_17.jpg",
@@ -895,7 +846,7 @@
         "Gue"
       ]
     },
-    "seconds": 3.16
+    "seconds": 8.05
   },
   {
     "file": "real_18.jpg",
@@ -943,7 +894,7 @@
       "year": null,
       "tokens": []
     },
-    "seconds": 3.46
+    "seconds": 9.86
   },
   {
     "file": "real_19.jpg",
@@ -1004,7 +955,7 @@
         "{"
       ]
     },
-    "seconds": 16.45
+    "seconds": 47.86
   },
   {
     "file": "real_20.jpg",
@@ -1064,6 +1015,6 @@
         "[Opp5]"
       ]
     },
-    "seconds": 7.93
+    "seconds": 11.3
   }
 ]

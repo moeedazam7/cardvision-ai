@@ -41,7 +41,7 @@ def main() -> None:
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = {m["file"]: m for m in json.loads((REAL / "manifest.json").read_text())}
-    rows = []
+    rows, thumbs = [], []
     for f in sorted(manifest):
         img = cv2.imread(str(REAL / f))
         t0 = time.perf_counter()
@@ -70,7 +70,20 @@ def main() -> None:
             sheet = np.hstack([sheet, sep, t])
         cv2.imwrite(str(OUT / f.replace(".png", ".jpg")), sheet, [cv2.IMWRITE_JPEG_QUALITY, 85])
         rows.append(row)
+        k = min(300 / tiles[0].shape[0], 320 / tiles[0].shape[1])
+        t = cv2.resize(tiles[0], None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+        t = cv2.copyMakeBorder(t, 26, 300 - t.shape[0], 0, 320 - t.shape[1], cv2.BORDER_CONSTANT, value=(255, 255, 255))
+        label = f"{f[5:7]}  conf {row['detection_conf']:.2f}" + ("  FLAGGED" if row["flagged"] else "")
+        cv2.rectangle(t, (0, 0), (t.shape[1], 26), (255, 255, 255), -1)
+        cv2.putText(t, label, (6, 19), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 200) if row["flagged"] else (0, 120, 0), 1, cv2.LINE_AA)
+        thumbs.append(t)
         print(f, row["detection_conf"], row.get("centring"), row.get("defect_candidates"), row.get("ocr", {}).get("name"))
+    # overview grid used in README and docs/REAL_WORLD.md
+    cols = 6
+    cells = [cv2.copyMakeBorder(t, 4, 4, 4, 4, cv2.BORDER_CONSTANT, value=(255, 255, 255)) for t in thumbs]
+    cells += [np.full_like(cells[0], 255)] * (-len(cells) % cols)
+    grid = np.vstack([np.hstack(cells[i:i + cols]) for i in range(0, len(cells), cols)])
+    cv2.imwrite(str(ROOT / "docs" / "img" / "real_overview.jpg"), grid, [cv2.IMWRITE_JPEG_QUALITY, 85])
     (OUT / "results.json").write_text(json.dumps(rows, indent=2, ensure_ascii=False, default=str))
 
 

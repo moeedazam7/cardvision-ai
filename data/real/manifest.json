@@ -61,7 +61,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bertha_Heyman_1888_tobacco_card.jpg",
     "license": "Public domain",
     "license_url": "",
-    "author": "Unknown authorUnknown author",
+    "author": "Unknown author",
     "original_size": [
       1121,
       1449
@@ -75,7 +75,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bill_russell_fleer_card_1961.jpg",
     "license": "Public domain",
     "license_url": "",
-    "author": "Unknown authorUnknown author",
+    "author": "Unknown author",
     "original_size": [
       747,
       1049
@@ -126,20 +126,6 @@
     "modifications": "Commons thumbnail (longest side <= 1280 px) as served by the Commons API"
   },
   {
-    "file": "real_11.jpg",
-    "title": "File:Feyenoord-Go-Ahead-Cigarette-Card.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Feyenoord-Go-Ahead-Cigarette-Card.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "author": "Unknown authorUnknown author",
-    "original_size": [
-      1200,
-      856
-    ],
-    "bytes": 286566,
-    "modifications": "Commons thumbnail (longest side <= 1280 px) as served by the Commons API"
-  },
-  {
     "file": "real_12.jpg",
     "title": "File:Fox mc638.24 (9494431811).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Fox_mc638.24_(9494431811).jpg",
@@ -173,7 +159,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Lance_Alworth_wr.jpg",
     "license": "Public domain",
     "license_url": "",
-    "author": "Unknown authorUnknown author",
+    "author": "Unknown author",
     "original_size": [
       822,
       1344

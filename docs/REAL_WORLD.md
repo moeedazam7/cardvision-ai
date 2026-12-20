@@ -12,23 +12,24 @@ Reproduce: `python scripts/evaluate_real.py --models` writes one annotated sheet
 
 ## Data
 
-19 openly licensed images from Wikimedia Commons, listed with source URL, author and licence in
+18 openly licensed images from Wikimedia Commons, listed with source URL, author and licence in
 [`data/real/manifest.json`](../data/real/manifest.json). Licences: public domain, CC0, CC BY 2.0/4.0
 and CC BY-SA 4.0. The images were chosen to cover different conditions, not to suit the pipeline,
 and none of them was used to tune any parameter before this run. They are:
 
 | Kind | Images |
 |---|---|
-| Flat scans: the card fills the frame, no background | 02, 04, 05, 06, 11, 14, 18 |
+| Flat scans: the card fills the frame, no background | 02, 04, 05, 06, 14, 18 |
 | Single card photographed on a background (museum, archive, phone) | 09, 10, 12, 19, 20 |
 | Card inside a graded slab | 13 |
 | Several cards or a non-card scene | 01, 03 (a display box of packs), 08, 15, 16, 17 |
 
 They include vintage tobacco cards with worn corners, modern chrome and holographic cards, a card
 back, landscape-format cards, a dark wooden table, a phone photo on blue cloth and a museum
-lightbox. There are only 19 images: this is a qualitative check, not a benchmark.
+lightbox. There are only 18 images: this is a qualitative check, not a benchmark. A 19th image (a 1933 Dutch
+cigarette card) was removed before publishing because Commons marks it as still copyrighted in the US.
 
-![Detection on all 19 real images](img/real_overview.jpg)
+![Detection on all 18 real images](img/real_overview.jpg)
 
 ## Card detection
 
@@ -38,16 +39,16 @@ Verdict from visual inspection of each outline: is it on the physical edge of th
 |---|---|---|
 | Correct outline, not flagged | 09, 10, 13, 19, 20 | 5 |
 | Correct outline, but flagged low confidence (false alarm) | 04 (flat scan), 12 (narrow vintage card, square corners) | 2 |
-| Wrong outline, flagged low confidence | 01, 02, 03, 05, 06, 08, 11, 14, 15, 16, 17, 18 | 12 |
+| Wrong outline, flagged low confidence | 01, 02, 03, 05, 06, 08, 14, 15, 16, 17, 18 | 11 |
 | Wrong outline, **not** flagged | none | 0 |
 
 What this shows:
 
 - **Flat scans fail.** The detector looks for a card that stands out from a background. In a scan
-  with no background it locks onto a face or a printed panel. Six of the seven scans fail like this.
-  All six are flagged. The app now has a one-click **"Whole image is the card (scan)"** correction
+  with no background it locks onto a face or a printed panel. Five of the six scans fail like this.
+  All five are flagged. The app now has a one-click **"Whole image is the card (scan)"** correction
   for this case.
-- **Landscape cards** (02, 11) are not handled: the warp assumes a portrait card. A reviewer can fix
+- **Landscape cards** (02) are not handled: the warp assumes a portrait card. A reviewer can fix
   this by entering corners in the right order, but the detector does not.
 - **Multi-card photos** (01, 15, 16, 17) and the non-card scene (03) cannot be resolved
   automatically. The pipeline does not know which card is meant.
@@ -65,7 +66,8 @@ is chosen; they only lower confidence and add a note for the reviewer:
    point where the fitted sides meet (gap of 0.014 to 0.076 of card width on correct synthetic
    detections). A printed frame has sharp corners (gap 0.0008 to 0.0021 on the wrong ones). A gap
    below 0.006 multiplies confidence by 0.45. On the 200 synthetic photos this moved confident
-   errors from 8 to 1. No correct detection was flagged.
+   errors from 8 to 1. Those 200 photos are the same development set the cue was designed on, not a
+   holdout. No correct detection was flagged.
 2. **Separate card-like objects.** If another card-shaped candidate (confidence ≥ 0.5) exists that
    neither contains nor is contained by the chosen outline, confidence is multiplied by 0.6. This
    has no effect on synthetic data (one card per photo).
@@ -73,7 +75,8 @@ is chosen; they only lower confidence and add a note for the reviewer:
 Honest caveats:
 
 - The second cue was designed **after** looking at these real failures (01, 03 and 17 were
-  confidently wrong with the first cue alone). So "0 unflagged errors" on this set is in-sample. It
+  confidently wrong with the first cue alone). So "0 unflagged errors" on this set is in-sample:
+  these are development images, not an independent holdout set. It
   needs checking on new real photos.
 - Corner rounding also fires on genuinely square-cut vintage cards and on scans cropped at the card
   edge. That causes the two false alarms (04, 12). The note says so, and the reviewer confirms with
@@ -132,4 +135,5 @@ cards.
 
 ## Runtime
 
-3 to 16 s per image on an Apple M3 CPU with OCR, and 0.2 to 0.6 s without OCR.
+With OCR, 6 to 48 s per image in the latest run on an Apple M3 CPU (an earlier run took 3 to 16 s;
+times vary with machine load and are dominated by OCR). Without OCR, 0.2 to 0.6 s.
